@@ -1,0 +1,31 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "systemrdl",
+      "camelcase": "SystemRDL",
+      "title": "SystemRDL",
+      "scope": "source.systemrdl",
+      "file-types": [
+        "systemrdl"
+      ],
+      "injection-regex": "^systemrdl$",
+      "class-name": "TreeSitterSystemrdl"
+    }
+  ],
+  "metadata": {
+    "license": "MIT",
+    "version": "0.8.0",
+    "description": "SystemRDL 2.0 Parser",
+    "links": {
+      "repository": "https://github.com/SystemRDL/tree-sitter-systemrdl"
+    }
+  },
+   "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true
+  }
+}
